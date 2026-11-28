@@ -21,7 +21,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 | 2. Objectives | ✅ Done: requirements R0–R10 with thresholds fixed on 13 Nov 2026, before building | [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx), Section 05 |
 | 3. Design and development | ⏳ Next: artifact v1 in Google Colab | `9.Sourcing_Assistant` (to be added) |
 | 4. Demonstration | ⏳ Pending | — |
-| 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5–6); user evaluation pending | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data) |
+| 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5, 6 and 11: reproducibility and bias audit); user evaluation pending | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data), [11](11.Bias_Audit_Report) |
 | 6. Communication | ⏳ In progress: presented at the III Congreso Internacional Mundo Económico (UNMSM, 19 Nov 2026) | this repository |
 
 ## Contents by topic
@@ -46,7 +46,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 * None of the 37 studies in the systematic review uses the customs declaration as unit of analysis or offers a tool that turns customs records into sourcing decisions.
 
 ## Transparency note
-The project started with a positivist design. After identifying a practical problem in the company where the researcher works as import assistant, it was reoriented to Design Science Research. The positivist study is kept as Phase 1, and the design requirements were fixed before the artifact was built. The researcher's dual role is declared as a conflict of interest and mitigated (Deliverable 3, Section 07). The company is called "Empresa A"; its own data and the raw Veritrade files are never published.
+The project started with a positivist design. After identifying a practical problem in the company where the researcher works as import assistant, it was reoriented to Design Science Research. The positivist study is kept as Phase 1, and the design requirements were fixed before the artifact was built. The researcher's dual role is declared as a conflict of interest and mitigated (Deliverable 3, Section 07). The company is called "Empresa A"; its own data and the raw Veritrade files are never published. **Protocol amendment (19 Nov 2026):** the synthetic demonstration dataset planned in the protocol (Deliverable 3) was dropped; all analyses use the real records, as set out in the data management plan (topic 10).
 
 ## Pending
 * Build and evaluate artifact v1 (requirements R0–R10).

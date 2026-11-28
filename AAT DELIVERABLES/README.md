@@ -35,6 +35,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 | 6 | Reproducibility audit: DATE paper and my own data | [6.Reproducibility_Audit_My_Data](6.Reproducibility_Audit_My_Data) · DATE audit: https://github.com/angelaacosta-byte/date-repro-audit |
 | 7 | Model card and datasheet | [7.Model_card.md](7.Model_card.md) · [7.Datasheet.md](7.Datasheet.md) |
 | 10 | Data management plan and legal compliance checklist (FAIR, k-anonymity, Ley 29733) | [10.Data_Management_Plan](10.Data_Management_Plan) |
+| 11 | Bias audit of my sourcing engine by origin of supply (AIF360, Fairlearn; equal opportunity) | [11.Bias_Audit_Report](11.Bias_Audit_Report) |
 
 **Supporting material:** [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook) — Phase 1 (problem diagnosis): the full positivist analysis of the market data, which also provides the assistant's components.
 

@@ -1,8 +1,8 @@
-> **Role in the Design Science thesis (Nov 2026):** this audit is the technical evaluation of the data and model that the sustainable sourcing assistant uses (data quality, lineage, stability, leakage control). See [Deliverable 3, Version 5](../3.Research_Protocol_Angela_Acosta.docx).
+> **Role in the Design Science thesis (Nov 2026):** this audit is the technical evaluation of the data and model that the sustainable sourcing assistant uses (data quality, lineage, stability, leakage control). See [Deliverable 3, Version 5.1](../3.Research_Protocol_Angela_Acosta.docx).
 
 # Reproducibility Audit (Session 6) · Part 1: a published paper · Part 2: my own data
 
-**Thesis:** Sustainable Import Patterns of Tissue Parent Rolls in Peru (2020–2025): A Machine Learning Analysis of Customs Import Records
+**Thesis:** Design of a Sustainable Sourcing Assistant from Customs Import Records: A Design Science Study in a Peruvian Tissue-Paper Importer (this audit was done in October 2026, under the earlier positivist title *Sustainable Import Patterns of Tissue Parent Rolls in Peru (2020–2025)*)
 **Author:** Angela Milén Acosta Ticona · Doctoral Program in Deep Tech, AI & Emerging Technologies, UNMSM · Course: Research Methods & Scientific Integrity in AI (Dr. Loveleen Gaur)
 
 **EN:** In Part 1 I audited a published paper (DATE, Kim et al., KDD 2020: https://github.com/angelaacosta-byte/date-repro-audit). Here I apply the same audit to **my own data and pipeline**: data versions, data quality, reproducible cleaning, anomaly stability, 20-seed stability, the seeded vs unseeded test, the Session 6 labs (leakage, twins, effect sizes) and the Session 6 scorecard.

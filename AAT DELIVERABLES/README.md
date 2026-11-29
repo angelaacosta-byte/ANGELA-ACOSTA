@@ -18,9 +18,9 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 | Phase | Status | Where |
 |---|---|---|
 | 1. Problem identification | ✅ Done: diagnosis of 2,994 real declarations (2020–2025) and of the case company | [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook), [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx) |
-| 2. Objectives | ✅ Done: requirements R0–R10 with thresholds fixed on 13 Nov 2026, before building | [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx), Section 05 |
-| 3. Design and development | ⏳ Next: artifact v1 in Google Colab | `9.Sourcing_Assistant` (to be added) |
-| 4. Demonstration | ⏳ Pending | — |
+| 2. Objectives | ✅ Done: requirements R0–R10 with thresholds fixed on 13 Nov 2026, before building; R0 and R5 reworded on 28 Nov 2026, before the held-out evaluation (Protocol v5.2) | [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx), Section 05 |
+| 3. Design and development | ✅ Artifact v1 built in Google Colab | `9.Sourcing_Assistant` (to be added) |
+| 4. Demonstration | ⏳ In progress: v1 used unchanged on real November 2026 exports, with manual review | — |
 | 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5, 6 and 11: reproducibility and bias audit); user evaluation pending | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data), [11](11.Bias_Audit_Report) |
 | 6. Communication | ⏳ In progress: presented at the III Congreso Internacional Mundo Económico (UNMSM, 19 Nov 2026) | this repository |
 
@@ -29,7 +29,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 |---|---|---|
 | 1 | Research paradigm (Design Science Research) | [1.Research_Paradigm_Angela_Acosta.docx](1.Research_Paradigm_Angela_Acosta.docx) |
 | 2 | Method selection (method-fit matrix: DSR 94/100) | [2.Method_Fit_Matrix_Angela_Acosta.docx](2.Method_Fit_Matrix_Angela_Acosta.docx) |
-| 3 | Research protocol (Version 5.1, DSR; requirements R0–R10) | [3.Research_Protocol_Angela_Acosta.docx](3.Research_Protocol_Angela_Acosta.docx) |
+| 3 | Research protocol (Version 5.2, DSR; requirements R0–R10) | [3.Research_Protocol_Angela_Acosta.docx](3.Research_Protocol_Angela_Acosta.docx) |
 | 4 | Systematic review and PRISMA 2020 (319 records → 37 studies) | [4.Systematic_Review_Angela_Acosta.docx](4.Systematic_Review_Angela_Acosta.docx) · every excluded record with its reason: [D4_Excluded_studies.xlsx](D4_Excluded_studies.xlsx) |
 | 5 | Reproducible ML pipeline: the assistant's analytical engine (automated check, 20 seeds) | [5.Reproducible_ML_Pipeline](5.Reproducible_ML_Pipeline) · live check: https://github.com/angelaacosta-byte/repro-lab-roll-paper |
 | 6 | Reproducibility audit: DATE paper and my own data | [6.Reproducibility_Audit_My_Data](6.Reproducibility_Audit_My_Data) · DATE audit: https://github.com/angelaacosta-byte/date-repro-audit |
@@ -43,11 +43,11 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 * Only **4.4%** of parent-roll declarations state recycled fibre or a certification; no significant trend 2020–2025 (odds ratio 0.95 per year, p = 0.34). Recycled-fibre claims alone fall slightly (odds ratio 0.88 per year, p = 0.02), but the result is not robust: p = 0.07 without anomalies and p = 0.14 without 2020–2021.
 * Recycled-fibre parent rolls cost about **13–15% less per kg** than virgin ones.
 * Structured customs fields predict the sustainability label about 10 times better than chance: PR-AUC 0.47 ± 0.02 (mean ± SD of the 20 seed means, which range from 0.42 to 0.52; single folds vary much more, SD 0.23), against a base rate of 0.04; XGBoost does not beat logistic regression.
-* None of the 37 studies in the systematic review uses the customs declaration as unit of analysis or offers a tool that turns customs records into sourcing decisions.
+* None of the 37 studies included in the systematic review uses the customs declaration as unit of analysis or offers a tool that turns customs records into sourcing decisions (the search did not include decision-support terms, so this holds within its scope).
 
 ## Transparency note
 The project started with a positivist design. After identifying a practical problem in the company where the researcher works as import assistant, it was reoriented to Design Science Research. The positivist study is kept as Phase 1, and the design requirements were fixed before the artifact was built. The researcher's dual role is declared as a conflict of interest and mitigated (Deliverable 3, Section 07). The company is called "Empresa A"; its own data and the raw Veritrade files are never published. **Protocol amendment (19 Nov 2026):** the synthetic demonstration dataset planned in the protocol (Deliverable 3) was dropped; all analyses use the real records, as set out in the data management plan (topic 10).
 
 ## Pending
-* Build and evaluate artifact v1 (requirements R0–R10).
+* Evaluate artifact v1 (requirements R0–R10) on 4 held-out weeks, with the purchasing manager's independent reference cleaning.
 * Two-rater validation of the sustainability detector (Cohen's kappa) on 200 descriptions.

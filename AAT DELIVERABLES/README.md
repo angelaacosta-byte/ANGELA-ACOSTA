@@ -19,7 +19,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 |---|---|---|
 | 1. Problem identification | ✅ Done: diagnosis of 2,994 real declarations (2020–2025) and of the case company | [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook), [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx) |
 | 2. Objectives | ✅ Done: requirements R0–R10 with thresholds fixed on 13 Nov 2026, before building; R0 and R5 reworded on 28 Nov 2026, before the held-out evaluation (Protocol v5.2) | [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx), Section 05 |
-| 3. Design and development | ✅ Artifact v1 built in Google Colab | `9.Sourcing_Assistant` (to be added) |
+| 3. Design and development | ✅ Artifact v1 built in Google Colab | [9.Sourcing_Assistant](9.Sourcing_Assistant) |
 | 4. Demonstration | ⏳ In progress: v1 used unchanged on real November 2026 exports, with manual review | — |
 | 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5, 6 and 11: reproducibility and bias audit); user evaluation pending | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data), [11](11.Bias_Audit_Report) |
 | 6. Communication | ⏳ In progress: presented at the III Congreso Internacional Mundo Económico (UNMSM, 19 Nov 2026) | this repository |
@@ -34,6 +34,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 | 5 | Reproducible ML pipeline: the assistant's analytical engine (automated check, 20 seeds) | [5.Reproducible_ML_Pipeline](5.Reproducible_ML_Pipeline) · live check: https://github.com/angelaacosta-byte/repro-lab-roll-paper |
 | 6 | Reproducibility audit: DATE paper and my own data | [6.Reproducibility_Audit_My_Data](6.Reproducibility_Audit_My_Data) · DATE audit: https://github.com/angelaacosta-byte/date-repro-audit |
 | 7 | Model card and datasheet | [7.Model_card.md](7.Model_card.md) · [7.Datasheet.md](7.Datasheet.md) |
+| 9 | Sustainable sourcing assistant, artifact v1 (Google Colab notebook, no data) | [9.Sourcing_Assistant](9.Sourcing_Assistant) |
 | 10 | Data management plan and legal compliance checklist (FAIR, k-anonymity, Ley 29733) | [10.Data_Management_Plan](10.Data_Management_Plan) |
 | 11 | Bias audit of my sourcing engine by origin of supply (AIF360, Fairlearn; equal opportunity) | [11.Bias_Audit_Report](11.Bias_Audit_Report) |
 

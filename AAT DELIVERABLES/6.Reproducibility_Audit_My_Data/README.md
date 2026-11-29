@@ -47,7 +47,7 @@
 | `figures/`, `outputs/` | Figures and tables produced by the notebook |
 
 ## Data
-The three Veritrade files are commercially sensitive and are **not** published here. Their MD5 fingerprints are listed in Section 1 of the notebook; the anonymised feature table is public in https://github.com/angelaacosta-byte/repro-lab-roll-paper.
+The three Veritrade files are commercially sensitive and are **not** published here. Their MD5 fingerprints are listed in Section 1 of the notebook; the pseudonymized feature table (importer codes, no names or RUCs) is public in https://github.com/angelaacosta-byte/repro-lab-roll-paper.
 
 ## Reproduce
 Put `01_raw_veritrade.xlsx`, `02_prefiltered.xlsx` and `03_final_bobinas.xlsx` in `data/`, then `pip install -r requirements.txt` and *Run All*. Section 6 gives different numbers on every run **on purpose** (it shows what happens without a seed).

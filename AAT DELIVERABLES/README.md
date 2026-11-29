@@ -29,7 +29,7 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 |---|---|---|
 | 1 | Research paradigm (Design Science Research) | [1.Research_Paradigm_Angela_Acosta.docx](1.Research_Paradigm_Angela_Acosta.docx) |
 | 2 | Method selection (method-fit matrix: DSR 94/100) | [2.Method_Fit_Matrix_Angela_Acosta.docx](2.Method_Fit_Matrix_Angela_Acosta.docx) |
-| 3 | Research protocol (Version 5, DSR; requirements R0–R10) | [3.Research_Protocol_Angela_Acosta.docx](3.Research_Protocol_Angela_Acosta.docx) |
+| 3 | Research protocol (Version 5.1, DSR; requirements R0–R10) | [3.Research_Protocol_Angela_Acosta.docx](3.Research_Protocol_Angela_Acosta.docx) |
 | 4 | Systematic review and PRISMA 2020 (319 records → 37 studies) | [4.Systematic_Review_Angela_Acosta.docx](4.Systematic_Review_Angela_Acosta.docx) · every excluded record with its reason: [D4_Excluded_studies.xlsx](D4_Excluded_studies.xlsx) |
 | 5 | Reproducible ML pipeline: the assistant's analytical engine (automated check, 20 seeds) | [5.Reproducible_ML_Pipeline](5.Reproducible_ML_Pipeline) · live check: https://github.com/angelaacosta-byte/repro-lab-roll-paper |
 | 6 | Reproducibility audit: DATE paper and my own data | [6.Reproducibility_Audit_My_Data](6.Reproducibility_Audit_My_Data) · DATE audit: https://github.com/angelaacosta-byte/date-repro-audit |
@@ -40,9 +40,9 @@ In the case company (**Empresa A**, one of the three largest importers out of 73
 **Supporting material:** [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook) — Phase 1 (problem diagnosis): the full positivist analysis of the market data, which also provides the assistant's components.
 
 ## Phase 1 results (diagnosis)
-* Only **4.4%** of parent-roll declarations state recycled fibre or a certification; no significant trend 2020–2025.
+* Only **4.4%** of parent-roll declarations state recycled fibre or a certification; no significant trend 2020–2025 (odds ratio 0.95 per year, p = 0.34). Recycled-fibre claims alone fall slightly (odds ratio 0.88 per year, p = 0.02), but the result is not robust: p = 0.07 without anomalies and p = 0.14 without 2020–2021.
 * Recycled-fibre parent rolls cost about **13–15% less per kg** than virgin ones.
-* Structured customs fields predict the sustainability label about 10 times better than chance: PR-AUC 0.47 ± 0.02 over 20 seeds (base rate 0.04); XGBoost does not beat logistic regression.
+* Structured customs fields predict the sustainability label about 10 times better than chance: PR-AUC 0.47 ± 0.02 (mean ± SD of the 20 seed means, which range from 0.42 to 0.52; single folds vary much more, SD 0.23), against a base rate of 0.04; XGBoost does not beat logistic regression.
 * None of the 37 studies in the systematic review uses the customs declaration as unit of analysis or offers a tool that turns customs records into sourcing decisions.
 
 ## Transparency note

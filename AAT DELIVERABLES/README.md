@@ -3,7 +3,7 @@
 
 **Author:** Angela Milén Acosta Ticona · Doctoral Program in Deep Tech, AI & Emerging Technologies, UNMSM
 **Course:** Research Methods & Scientific Integrity in AI · Dr. Loveleen Gaur · 2026
-**Paradigm:** Design Science Research (DSR), grounded in pragmatism · **Status:** in progress, Phases 1–2 complete
+**Paradigm:** Design Science Research (DSR), grounded in pragmatism · **Status:** in progress, Phases 1–3 complete (artifact v1 built); demonstration in progress
 
 ## Problem
 Peruvian converters import tissue parent rolls (*bobinas*) and convert them into toilet paper, towels and napkins.

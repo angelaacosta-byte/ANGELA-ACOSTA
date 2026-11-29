@@ -6,9 +6,13 @@ The artifact of the thesis. It runs in Google Colab: the user uploads Veritrade 
 
 | File | What it is |
 |---|---|
-| [Asistente_Bobinas_v1.ipynb](Asistente_Bobinas_v1.ipynb) | The artifact v1 (open in Google Colab; the interface is in Spanish, for the purchasing team). It contains the cleaning rules and the engine; it contains **no data** |
+| [Asistente_Bobinas_v1.ipynb](Asistente_Bobinas_v1.ipynb) | The artifact v1 (open in Google Colab; the interface is in Spanish, for the purchasing team). It contains **no data** |
+| [limpieza_reglas.py](limpieza_reglas.py) | Readable copy of the cleaning rules embedded in the notebook (identical to the embedded code) |
+| [sourcing_assistant.py](sourcing_assistant.py) | Readable copy of the report engine embedded in the notebook (identical to the embedded code) |
 
-**Version.** v1, frozen on 17 November 2026 (notebook MD5 `4cb4b04440960688a96d7c5f02237615`). It was used unchanged on real November 2026 exports with manual review (pilot, reported as demonstration; Protocol Amendment 5.2).
+**Version.** v1, frozen on 17 November 2026 and uploaded to this repository on 28 November 2026 (notebook MD5 `4cb4b04440960688a96d7c5f02237615`). It was used unchanged on real November 2026 exports with manual review (pilot, reported as demonstration; Protocol Amendment 5.2).
+
+**What v1 does not include yet.** The logistic-regression engine of Deliverable 5 is not part of v1; it is added in v1.1. A comment in the v1 code still describes R5 as "model ranking", the wording before Protocol Amendment 5.2. The code is left unchanged so that v1 stays exactly as it was used; v1.1 follows the amended R5, in which the model only prompts a request for evidence.
 
 **What the report contains.** Sheets Como_leer, Resumen, Bobinas, Revisar, Excluidos, Precios, Sostenible, Importadores, Mi_empresa (optional, by tax ID) and Archivos (MD5 of each input file).
 
@@ -20,7 +24,10 @@ The artifact of the thesis. It runs in Google Colab: the user uploads Veritrade 
 | R1 price against similar imports | "Precio vs mercado" column and Precios sheet (at least 5 records from 3 importers, 12-month window) |
 | R2 where sustainable supply exists | Sostenible sheet |
 | R3–R4 claims shown and flagged "to verify" | "Frase encontrada" and "Verificacion" columns |
+| R5 origins with price and declared supply; model only as a prompt | Pending: v1.1 (the engine is not in v1) |
+| R6 every result explained | Partly in v1: each price shows the comparison level used, and the Precios sheet shows records and importers; the engine's variables come in v1.1 |
 | R7 confidentiality | Price groups need at least 3 importers; nothing is uploaded anywhere but the user's own Colab session |
+| R8 usable without programming | Pending: SUS evaluation with the purchasing manager and 3–5 external staff |
 | R9–R10 same rules for every new export, Excel output | One notebook, no code changes; .xlsx download |
 
 **Privacy.** The notebook holds code only. Veritrade exports, reports and Empresa A's data are never stored in this repository (data management plan, topic 10).

@@ -9,7 +9,7 @@ Plan for the data of the Design Science study *Design of a Sustainable Sourcing 
 
 ### 1. Data description
 
-Secondary data: Peruvian customs import declarations (SUNAT) for HS 4803.00.90, 4818.20 and 4818.90, 2020–2025, licensed from Veritrade as Excel exports (20,303 rows; fields such as date, customs office, importer name and tax ID (RUC), supplier, origin, net kg, FOB/CIF value and commercial description). Written cleaning rules reduce them to 2,994 parent-roll declarations (dataset v1, MD5 f2d7e5e5…, frozen; v2 = 3,003 after expert correction), from which I derive a 15-variable model dataset (CSV), aggregated tables, code and model outputs. For the 2026 evaluation of the sourcing assistant I will also generate at least 8 weekly export–summary pairs, two-rater labels on 200 descriptions, and a SUS questionnaire plus interview notes from one purchasing manager at the case company (Empresa A).
+Secondary data: Peruvian customs import declarations (SUNAT) for HS 4803.00.90, 4818.20 and 4818.90, 2020–2025, licensed from Veritrade as Excel exports (20,303 rows; fields such as date, customs office, importer name and tax ID (RUC), supplier, origin, net kg, FOB/CIF value and commercial description). Written cleaning rules reduce them to 2,994 parent-roll declarations (dataset v1, MD5 f2d7e5e5…, frozen), from which I derive a 15-variable model dataset (CSV), aggregated tables, code and model outputs. For the 2026 evaluation of the sourcing assistant I will also generate at least 8 weekly export–summary pairs, two-rater labels on 200 descriptions, and a SUS questionnaire plus interview notes from one purchasing manager at the case company (Empresa A).
 
 ### 2. FAIR compliance
 

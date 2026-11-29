@@ -7,7 +7,7 @@
 
 **Paradigm:** Design Science Research · **Status:** Phases 1–2 complete (diagnosis and requirements); artifact under construction.
 
-👉 **Start here: [AAT DELIVERABLES](AAT%20DELIVERABLES)** — title, problem, the Design Science phases, every topic (paradigm, method, protocol, systematic review, reproducibility, audit, model card, analysis) and results.
+👉 **Start here: [AAT DELIVERABLES](AAT%20DELIVERABLES)** — title, problem, the Design Science phases, every topic (paradigm, method, protocol, systematic review, reproducibility, audit, model card, analysis, data management plan, bias audit) and results.
 
 | Related repositories | |
 |---|---|

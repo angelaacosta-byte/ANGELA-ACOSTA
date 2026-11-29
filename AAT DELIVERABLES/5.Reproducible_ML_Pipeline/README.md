@@ -114,4 +114,4 @@ Headline result (20 seeds): PR-AUC = 0.4686 ± 0.0212 (mean ± SD); base rate = 
 | Extra checks | — | Privacy test (no firm names) and leakage test (no shared importer) |
 
 ## Licence
-Code: MIT. Data: derived from Veritrade records under their terms of use; published only in anonymised, feature-level form for reproducibility.
+Code: MIT. Data: derived from Veritrade records under their terms of use; published only in pseudonymized, feature-level form (importer codes, no names or RUCs) for reproducibility.

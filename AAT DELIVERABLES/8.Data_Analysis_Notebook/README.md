@@ -39,4 +39,4 @@ Two consecutive runs produce byte-identical tables in `outputs/`.
 * XGBoost predicts the signal on 2025 data (PR-AUC 0.42 vs 0.04 baseline) but does not significantly beat logistic regression (20 seeds × 5 grouped folds, corrected t-test p = 0.56).
 
 ## Ethics
-No human participants. Importer and supplier names are replaced by codes in all outputs. A proxy label is not proof that a firm is or is not sustainable.
+No human participants. Importer names are replaced by codes and supplier identity is used only as a yes/no flag; the exception is `outputs/validation_sample_to_label.csv`, which keeps the raw commercial descriptions (they can name a supplier's brand) so that two raters can label them. A proxy label is not proof that a firm is or is not sustainable.

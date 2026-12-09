@@ -1,5 +1,7 @@
 # 11 · Bias Audit Report (Session 12)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/ANGELA-ACOSTA/blob/main/AAT%20DELIVERABLES/11.Bias_Audit_Report/Deliverable12_Bias_Audit_Sourcing_Engine_Angela_Acosta.ipynb) — runs top to bottom in Colab: it downloads the pseudonymized table from this repository and checks its MD5.
+
 **Course:** Research Methods & Scientific Integrity in AI (Session 12, Algorithmic Bias) · **Instructor:** Dr. Loveleen Gaur
 **Student:** Angela Milén Acosta Ticona · **Date:** 27 November 2026
 

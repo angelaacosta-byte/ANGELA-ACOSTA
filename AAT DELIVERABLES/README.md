@@ -34,9 +34,9 @@ In the company studied (**Empresa A**, one of the three largest importers out of
 | 5 | Reproducible ML pipeline: the assistant's analytical engine (automated check, 20 seeds) | [5.Reproducible_ML_Pipeline](5.Reproducible_ML_Pipeline) · live check: https://github.com/angelaacosta-byte/repro-lab-roll-paper |
 | 6 | Reproducibility audit: DATE paper and my own data | [6.Reproducibility_Audit_My_Data](6.Reproducibility_Audit_My_Data) · DATE audit: https://github.com/angelaacosta-byte/date-repro-audit |
 | 7 | Model card and datasheet | [7.Model_card.md](7.Model_card.md) · [7.Datasheet.md](7.Datasheet.md) |
-| 9 | Sustainable sourcing assistant, artifact v1 (Google Colab notebook, no data) | [9.Sourcing_Assistant](9.Sourcing_Assistant) |
+| 9 | Sustainable sourcing assistant, artifact v1 (Google Colab notebook, no data) | [9.Sourcing_Assistant](9.Sourcing_Assistant) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/ANGELA-ACOSTA/blob/main/AAT%20DELIVERABLES/9.Sourcing_Assistant/Asistente_Bobinas_v1.ipynb) |
 | 10 | Data management plan and legal compliance checklist (FAIR, k-anonymity, Ley 29733) | [10.Data_Management_Plan](10.Data_Management_Plan) |
-| 11 | Bias audit of my sourcing engine by origin of supply (AIF360, Fairlearn; equal opportunity) | [11.Bias_Audit_Report](11.Bias_Audit_Report) |
+| 11 | Bias audit of my sourcing engine by origin of supply (AIF360, Fairlearn; equal opportunity) | [11.Bias_Audit_Report](11.Bias_Audit_Report) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/ANGELA-ACOSTA/blob/main/AAT%20DELIVERABLES/11.Bias_Audit_Report/Deliverable12_Bias_Audit_Sourcing_Engine_Angela_Acosta.ipynb) |
 | 12 | Ethics protocol (Session 9) and informed consent form | [12.Ethics_Protocol](12.Ethics_Protocol) |
 | 13 | Personal AI Use Policy (Session 13), signed | [13.AI_Use_Policy](13.AI_Use_Policy) |
 

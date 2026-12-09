@@ -5,7 +5,7 @@
 
 **Problem:** importers buy customs data that are cleaned by hand and give no price or sustainability information, so tissue parent rolls are bought without a market benchmark and almost never from sustainable sources (4.4% of 2,994 declarations, 2020–2025). This project designs and evaluates an assistant that turns those records into decisions, in a real importing company.
 
-**Paradigm:** Design Science Research · **Status:** Phases 1–3 complete (diagnosis, requirements and artifact v1); demonstration in progress on real November 2026 exports.
+**Paradigm:** Design Science Research · **Status:** Phases 1–2 complete (diagnosis and requirements); Phase 3: artifact v1 built (the model engine is added in v1.1); demonstration in progress on real November 2026 exports.
 
 👉 **Start here: [AAT DELIVERABLES](AAT%20DELIVERABLES)** — title, problem, the Design Science phases, every topic (paradigm, method, protocol, systematic review, reproducibility, audit, model card, analysis, data management plan, bias audit) and results.
 

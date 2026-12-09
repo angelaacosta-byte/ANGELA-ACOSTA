@@ -12,7 +12,7 @@
 | File | Content |
 |---|---|
 | `Part1_DATE_Reproducibility_Audit_Report.pdf` | Report on DATE (Kim et al., KDD 2020): paper metadata, experimental setup, leakage check, statistical rigor, re-execution, missing information, scorecard and top-3 recommendations |
-| `Part1_Session6_Labs_Your_Turn.ipynb` | The six Session 6 labs with my "Your turn" answers |
+| `Part1_Session6_Labs_Your_Turn.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/ANGELA-ACOSTA/blob/main/AAT%20DELIVERABLES/6.Reproducibility_Audit_My_Data/Part1_Session6_Labs_Your_Turn.ipynb) | The six Session 6 labs with my "Your turn" answers |
 | Code and logs | https://github.com/angelaacosta-byte/date-repro-audit |
 
 **Part 1 verdict:** 7 / 18 (39%), partially reproducible: no seeds (Precision@1% from 15.8% to 34.7% across unseeded runs), unpinned environment, no statistical test for the model comparison.
@@ -42,7 +42,7 @@
 ## Files
 | File | Content |
 |---|---|
-| `D6_Data_Quality_and_Reproducibility_Audit.ipynb` / `.html` | The audit, executed |
+| `D6_Data_Quality_and_Reproducibility_Audit.ipynb` / `.html` | The audit, executed (outputs saved in the notebook; re-running it needs the licensed Veritrade files, so it has no Colab button) |
 | `limpieza_reglas.py`, `decisiones_manuales.csv` | Cleaning rules and documented expert decisions (no firm names) |
 | `figures/`, `outputs/` | Figures and tables produced by the notebook |
 

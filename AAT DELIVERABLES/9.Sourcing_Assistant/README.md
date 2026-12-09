@@ -1,5 +1,7 @@
 # 9 · Sustainable Sourcing Assistant, artifact v1 (Design Science, Phase 3)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/ANGELA-ACOSTA/blob/main/AAT%20DELIVERABLES/9.Sourcing_Assistant/Asistente_Bobinas_v1.ipynb) — opens the artifact in Google Colab; you upload your own Veritrade exports (the notebook holds no data).
+
 **Student:** Angela Milén Acosta Ticona · **Course:** Research Methods & Scientific Integrity in AI · Dr. Loveleen Gaur · 2026
 
 The artifact of the thesis. It runs in Google Colab: the user uploads Veritrade exports (HS 4803.00.90, 4818.20, 4818.90) and downloads an Excel report that keeps only parent rolls for conversion, reads product type, grammage, recycled fibre and FSC/PEFC from the description, compares each price with similar imports by other importers and shows where sustainable supply exists.

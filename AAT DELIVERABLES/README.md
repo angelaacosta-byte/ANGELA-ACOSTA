@@ -3,7 +3,7 @@
 
 **Author:** Angela Milén Acosta Ticona · Doctoral Program in Deep Tech, AI & Emerging Technologies, UNMSM
 **Course:** Research Methods & Scientific Integrity in AI · Dr. Loveleen Gaur · 2026
-**Paradigm:** Design Science Research (DSR) · **Status:** in progress, Phases 1–3 complete (artifact v1 built); demonstration in progress
+**Paradigm:** Design Science Research (DSR) · **Status:** in progress: Phases 1–2 complete; Phase 3 artifact v1 built (engine added in v1.1); demonstration in progress
 
 ## Problem
 Peruvian converters import tissue parent rolls (*bobinas*) and convert them into toilet paper, towels and napkins.
@@ -37,13 +37,15 @@ In the company studied (**Empresa A**, one of the three largest importers out of
 | 9 | Sustainable sourcing assistant, artifact v1 (Google Colab notebook, no data) | [9.Sourcing_Assistant](9.Sourcing_Assistant) |
 | 10 | Data management plan and legal compliance checklist (FAIR, k-anonymity, Ley 29733) | [10.Data_Management_Plan](10.Data_Management_Plan) |
 | 11 | Bias audit of my sourcing engine by origin of supply (AIF360, Fairlearn; equal opportunity) | [11.Bias_Audit_Report](11.Bias_Audit_Report) |
+| 12 | Ethics protocol (Session 9) and informed consent form | [12.Ethics_Protocol](12.Ethics_Protocol) |
+| 13 | Personal AI Use Policy (Session 13), signed | [13.AI_Use_Policy](13.AI_Use_Policy) |
 
 **Supporting material:** [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook) — Phase 1 (problem diagnosis): the full positivist analysis of the market data, which also provides the assistant's components.
 
 ## Phase 1 results (diagnosis)
 * Only **4.4%** of parent-roll declarations state recycled fibre or a certification; no significant trend 2020–2025 (odds ratio 0.95 per year, p = 0.34). Recycled-fibre claims alone fall slightly (odds ratio 0.88 per year, p = 0.02), but the result is not robust: p = 0.07 without anomalies and p = 0.14 without 2020–2021.
 * Recycled-fibre parent rolls cost about **13–15% less per kg** than virgin ones.
-* Structured customs fields predict the sustainability label about 10 times better than chance: PR-AUC 0.47 ± 0.02 (mean ± SD of the 20 seed means, which range from 0.42 to 0.52; single folds vary much more, SD 0.23), against a base rate of 0.04; XGBoost does not beat logistic regression.
+* Structured customs fields predict the sustainability label about 10 times better than chance: PR-AUC 0.47 ± 0.02 (mean ± SD of the 20 seed means, which range from 0.42 to 0.52; single folds vary much more, SD 0.23), against a base rate of 0.04. On the 2025 temporal hold-out, the expected level for use on new exports, the logistic regression reaches PR-AUC 0.386 (base rate 0.042). XGBoost and logistic regression do not differ significantly (corrected resampled t-test, p = 0.55 in topic 5 and p = 0.56 in topic 8), so the simpler logistic regression is the engine.
 * None of the 37 studies included in the systematic review uses the customs declaration as unit of analysis or offers a tool that turns customs records into sourcing decisions (the search did not include decision-support terms, so this holds within its scope).
 
 ## Transparency note
@@ -52,3 +54,6 @@ The project started with an explanatory sequential mixed-methods design and, aft
 ## Pending
 * Evaluate artifact v1 (requirements R0–R10) on 4 held-out weeks, with the purchasing manager's independent reference cleaning.
 * Two-rater validation of the sustainability detector (Cohen's kappa) on 200 descriptions.
+* Approval of the user evaluation by the UNMSM research ethics committee, before any participant takes part.
+
+Changes made after each review are listed in [CHANGELOG.md](CHANGELOG.md).

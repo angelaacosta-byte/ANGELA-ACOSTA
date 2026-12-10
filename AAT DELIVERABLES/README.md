@@ -3,7 +3,7 @@
 
 **Author:** Angela Milén Acosta Ticona · Doctoral Program in Deep Tech, AI & Emerging Technologies, UNMSM
 **Course:** Research Methods & Scientific Integrity in AI · Dr. Loveleen Gaur · 2026
-**Paradigm:** Design Science Research (DSR) · **Status:** in progress: Phases 1–2 complete; Phase 3 artifact v1 built (engine added in v1.1); demonstration in progress
+**Paradigm:** Design Science Research (DSR) · **Status:** in progress: Phases 1–2 complete; Phase 3 artifact v1 built (engine added in v1.1); Phase 4 demonstration done; Phase 5 user evaluation after ethics approval
 
 ## Problem
 Peruvian converters import tissue parent rolls (*bobinas*) and convert them into toilet paper, towels and napkins.
@@ -20,8 +20,8 @@ In the company studied (**Empresa A**, one of the three largest importers out of
 | 1. Problem identification | ✅ Done: diagnosis of 2,994 real declarations (2020–2025) and of Empresa A | [8.Data_Analysis_Notebook](8.Data_Analysis_Notebook), [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx) |
 | 2. Objectives | ✅ Done: requirements R0–R10 with thresholds fixed on 13 Nov 2026, before building; R0 and R5 reworded on 28 Nov 2026, before the held-out evaluation (Protocol Amendment 5.2) | [3.Research_Protocol](3.Research_Protocol_Angela_Acosta.docx), Section 05 |
 | 3. Design and development | ✅ Artifact v1 built in Google Colab | [9.Sourcing_Assistant](9.Sourcing_Assistant) |
-| 4. Demonstration | ⏳ In progress: v1 used unchanged on real November 2026 exports, with manual review | — |
-| 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5, 6 and 11: reproducibility and bias audit); user evaluation pending | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data), [11](11.Bias_Audit_Report) |
+| 4. Demonstration | ✅ Done: v1 run unchanged on real 2026 exports (January–October and November); requirements checkable without participants verified: R1, R4, R6 (partial), R7, R9, R10 met; R2 not met (design finding for v1.1) | [Demonstration report](9.Sourcing_Assistant/Demonstration_Report.md) |
+| 5. Evaluation | ⏳ Technical evaluation of the engine done (topics 5, 6 and 11: reproducibility and bias audit); user evaluation (R0, R3, R8, decision task) starts after approval by the UNMSM research ethics committee ([12](12.Ethics_Protocol)) | [5](5.Reproducible_ML_Pipeline), [6](6.Reproducibility_Audit_My_Data), [11](11.Bias_Audit_Report) |
 | 6. Communication | ⏳ In progress: presented at the III Congreso Internacional Mundo Económico (UNMSM, 19 Nov 2026) | this repository |
 
 ## Contents by topic

@@ -1,0 +1,3 @@
+report,input_files,input_md5,parent_rolls,to_review,excluded,R1_share_compared,R1_met (>=0.80),R2_origins_with_sustainable_supply,R2_origins_with_price_difference,R2_met (>=3),R4_fsc_pefc_claims,R4_flagged,R4_met (100%),R6_rows_explained,R6_met_partial (all rows),R7_price_groups,R7_groups_below_minimum,R7_met,R10_missing_sheets,R10_met
+Reporte_bobinas_2026-12-09.xlsx,1,513163c20e4be873e3074e55539659a8,603,16,1894,1.0,True,1,1,False,34,34,True,603,True,10,0,True,,True
+Reporte_bobinas_2026-12-09 (1).xlsx,3,db5c3b8c8026e4a8c67de747ad1ddbf5; a5b0bb494dfd90a8419b89c5c5441199; db5c3b8c8026e4a8c67de747ad1ddbf5,39,1,145,0.949,True,1,1,False,9,9,True,39,True,1,0,True,,True

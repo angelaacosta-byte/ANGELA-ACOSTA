@@ -34,4 +34,6 @@ The artifact of the thesis. It runs in Google Colab: the user uploads Veritrade 
 
 **Privacy.** The notebook holds code only. Veritrade exports, reports and Empresa A's data are never stored in this repository (data management plan, topic 10).
 
-**Evaluation (pending).** R0 on 4 held-out weeks against the purchasing manager's independent reference cleaning; R3 with two raters on 200 descriptions; R8 with SUS from the purchasing manager and 3–5 external staff.
+**Demonstration (done).** [Demonstration_Report.md](Demonstration_Report.md): v1 run unchanged on January–October and November 2026 exports; technical checks in `requirement_checks.csv`, produced by `check_requirements.py` (also as the Colab notebook `Paso2_Verificacion.ipynb`). R2 was not met: a design finding for v1.1.
+
+**Evaluation (pending, after ethics approval).** R0 on 4 held-out weeks against the purchasing manager's independent reference cleaning; R3 with two raters on 200 descriptions; R8 with SUS from the purchasing manager and 3–5 external staff.
